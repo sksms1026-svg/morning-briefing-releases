@@ -1,9 +1,9 @@
 {
-  "version": "2.5.1",
-  "versionCode": 251,
-  "tag": "v2.5.1+251",
-  "apkName": "morning-briefing-v2.5.1+251.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v2.5.1%2B251.apk",
-  "size": 70482,
-  "notes": "훈허브 연결 상태 자동 진단(재시작 필요 여부·Tailscale 확인) 및 다시 불러오기 화면 개선"
+  "version": "2.6.0",
+  "versionCode": 260,
+  "tag": "v2.6.0+260",
+  "apkName": "morning-briefing-v2.6.0+260.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v2.6.0%2B260.apk",
+  "size": 189341,
+  "notes": "훈허브 없이 클라우드 브리핑 직결(Chrome Custom Tab · Google 로그인) + 일일 무료 한도 안전 관리 추가"
 }

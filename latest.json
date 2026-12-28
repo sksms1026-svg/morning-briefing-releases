@@ -1,9 +1,9 @@
 {
-  "version": "2.6.1",
-  "versionCode": 261,
-  "tag": "v2.6.1+261",
-  "apkName": "morning-briefing-v2.6.1+261.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v2.6.1%2B261.apk",
-  "size": 193437,
-  "notes": "주소창 없는 완전 풀스크린 네이티브 앱 전환 + 로그인 토큰 자동 연동 + 3일치 브리핑 즉시 로드"
+  "version": "3.0.1",
+  "versionCode": 301,
+  "tag": "v3.0.1+301",
+  "apkName": "morning-briefing-v3.0.1+301.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.0.1%2B301.apk",
+  "size": 226205,
+  "notes": "투데이 포털 홈 + 5개 주제 판 전면 개편 · 오늘 내 액션 자동 접힘 · 뮤즈 v2.3(가십·쓸모 한 줄) · 새 버전·당일 브리핑 자동 전환"
 }

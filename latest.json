@@ -1,9 +1,9 @@
 {
-  "version": "3.0.1",
-  "versionCode": 301,
-  "tag": "v3.0.1+301",
-  "apkName": "morning-briefing-v3.0.1+301.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.0.1%2B301.apk",
-  "size": 226205,
-  "notes": "투데이 포털 홈 + 5개 주제 판 전면 개편 · 오늘 내 액션 자동 접힘 · 뮤즈 v2.3(가십·쓸모 한 줄) · 새 버전·당일 브리핑 자동 전환"
+  "version": "3.1.0",
+  "versionCode": 310,
+  "tag": "v3.1.0+310",
+  "apkName": "morning-briefing-v3.1.0+310.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.1.0%2B310.apk",
+  "size": 230301,
+  "notes": "카드뉴스 다음 카드 미리보기+입체 스케일 모션 · 손가락 추종 판 전환+예고 배지 · 슬라이딩 탭 인디케이터 · 라이트박스 스와이프 모션"
 }

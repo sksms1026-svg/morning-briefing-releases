@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
-  "versionCode": 310,
-  "tag": "v3.1.0+310",
-  "apkName": "morning-briefing-v3.1.0+310.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.1.0%2B310.apk",
+  "version": "3.1.1",
+  "versionCode": 311,
+  "tag": "v3.1.1+311",
+  "apkName": "morning-briefing-v3.1.1+311.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.1.1%2B311.apk",
   "size": 230301,
-  "notes": "카드뉴스 다음 카드 미리보기+입체 스케일 모션 · 손가락 추종 판 전환+예고 배지 · 슬라이딩 탭 인디케이터 · 라이트박스 스와이프 모션"
+  "notes": "좌우 스와이프 잔상 제거 · 카드뉴스/주제판/라이트박스 네이티브 스크롤 최적화"
 }

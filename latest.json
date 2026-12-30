@@ -1,9 +1,9 @@
 {
-  "version": "3.2.0",
-  "versionCode": 320,
-  "tag": "v3.2.0+320",
-  "apkName": "morning-briefing-v3.2.0+320.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.2.0%2B320.apk",
-  "size": 234397,
-  "notes": "토스식 연속 세로 스크롤·모션 리빌 · 한눈에 읽히는 헤드라인 · 세종 실거래 표(기본 5건→최대 10건) · photo_url/색상표기 제거"
+  "version": "3.2.1",
+  "versionCode": 321,
+  "tag": "v3.2.1+321",
+  "apkName": "morning-briefing-v3.2.1+321.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.2.1%2B321.apk",
+  "size": 238493,
+  "notes": "GitHub 저장소 바로가기 링크 자동 생성 · 로컬 LLM 전용 섹션 추가 · 메이저 AI NEW 배지 및 이전 소식 자동 접힘"
 }

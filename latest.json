@@ -1,9 +1,9 @@
 {
-  "version": "3.1.1",
-  "versionCode": 311,
-  "tag": "v3.1.1+311",
-  "apkName": "morning-briefing-v3.1.1+311.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.1.1%2B311.apk",
-  "size": 230301,
-  "notes": "좌우 스와이프 잔상 제거 · 카드뉴스/주제판/라이트박스 네이티브 스크롤 최적화"
+  "version": "3.2.0",
+  "versionCode": 320,
+  "tag": "v3.2.0+320",
+  "apkName": "morning-briefing-v3.2.0+320.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.2.0%2B320.apk",
+  "size": 234397,
+  "notes": "토스식 연속 세로 스크롤·모션 리빌 · 한눈에 읽히는 헤드라인 · 세종 실거래 표(기본 5건→최대 10건) · photo_url/색상표기 제거"
 }

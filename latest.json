@@ -1,9 +1,9 @@
 {
-  "version": "3.2.2",
-  "versionCode": 322,
-  "tag": "v3.2.2+322",
-  "apkName": "morning-briefing-v3.2.2+322.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.2.2%2B322.apk",
-  "size": 242589,
-  "notes": "미국·국내 증시 토스 스타일 통합 표 복구 · 세종 실거래 8건 표 자동 파싱 · 네이버버드 미검증/이스케이프/빈 문구 제거"
+  "version": "3.2.3",
+  "versionCode": 323,
+  "tag": "v3.2.3+323",
+  "apkName": "morning-briefing-v3.2.3+323.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.2.3%2B323.apk",
+  "size": 37585,
+  "notes": "보안 전면 강화 · WebView/APK 공식 도메인 고정 · HTTPS 전용 · 백업 차단 · 초경량 APK(37KB)"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "3.2.1",
-  "versionCode": 321,
-  "tag": "v3.2.1+321",
-  "apkName": "morning-briefing-v3.2.1+321.apk",
-  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.2.1%2B321.apk",
-  "size": 238493,
-  "notes": "GitHub 저장소 바로가기 링크 자동 생성 · 로컬 LLM 전용 섹션 추가 · 메이저 AI NEW 배지 및 이전 소식 자동 접힘"
+  "version": "3.2.2",
+  "versionCode": 322,
+  "tag": "v3.2.2+322",
+  "apkName": "morning-briefing-v3.2.2+322.apk",
+  "apkUrl": "https://raw.githubusercontent.com/sksms1026-svg/morning-briefing-releases/main/releases/morning-briefing-v3.2.2%2B322.apk",
+  "size": 242589,
+  "notes": "미국·국내 증시 토스 스타일 통합 표 복구 · 세종 실거래 8건 표 자동 파싱 · 네이버버드 미검증/이스케이프/빈 문구 제거"
 }
